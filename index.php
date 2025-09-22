@@ -25,6 +25,8 @@ $result = mysqli_query($koneksi, "SELECT * FROM mobil");
                     <th class="px-6 py-3">Merk Mobil</th>
                     <th class="px-6 py-3">Stok</th>
                     <th class="px-6 py-3">Kategori</th>
+                    <th class="px-6 py-3">Tahun Pembuatan</th>
+                    <th class="px-6 py-3">Nomor Rangka</th>
                     <th class="px-6 py-3">Aksi</th>
                 </tr>
             </thead>
@@ -35,6 +37,8 @@ $result = mysqli_query($koneksi, "SELECT * FROM mobil");
                     <td class="px-6 py-3"><?= $row['merk_mobil']; ?></td>
                     <td class="px-6 py-3"><?= $row['stok']; ?></td>
                     <td class="px-6 py-3"><?= $row['kategori']; ?></td>
+                    <td class="px-6 py-3"><?= $row['tahun_pembuatan']; ?></td>
+                    <td class="px-6 py-3"><?= $row['nomor_rangka']; ?></td>
                     <td class="px-6 py-3">
                         <a href="ubah.php?id=<?= $row['id_mobil']; ?>" class="bg-yellow-500 hover:bg-yellow-600 text-white px-3 py-1 rounded-md mr-2">✏ Edit</a>
                         <a href="hapus.php?id=<?= $row['id_mobil']; ?>" onclick="return confirm('Yakin hapus data?')" class="bg-red-600 hover:bg-red-700 text-white px-3 py-1 rounded-md">🗑 Hapus</a>
